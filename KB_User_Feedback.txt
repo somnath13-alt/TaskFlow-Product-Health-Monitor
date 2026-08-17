@@ -1,0 +1,76 @@
+# TaskFlow — User Feedback & Sentiment Data
+
+## Last Updated: August 10, 2026
+
+---
+
+## NPS Overview
+
+- Current NPS: 38 (down from 45 six months ago)
+- Promoters: 42% | Passives: 34% | Detractors: 24%
+- Enterprise segment NPS: 51 (stable)
+- SMB segment NPS: 31 (down from 42 — driving the overall decline)
+- Free-tier NPS: 22 (down from 35)
+
+---
+
+## App Store & Review Ratings
+
+- iOS App Store: 3.9 stars (down from 4.4), 1,240 ratings in last 90 days
+- Google Play: 3.7 stars (down from 4.3), 980 ratings in last 90 days
+- Most common review theme: "mobile app feels slower and buggier since the redesign"
+- Recurring complaint keywords: "crashes," "lag," "sync issues," "notifications broken"
+
+---
+
+## Top Complaint Themes (This Month, Ranked by Frequency)
+
+1. **Mobile app performance** (34% of negative feedback) — slow load times, occasional crashes on Android, notification delays
+2. **Sync reliability** (21%) — tasks not syncing between desktop and mobile in real time, especially on flaky connections
+3. **Onboarding confusion** (18%) — new free-tier users report not understanding how to invite teammates or set up workflows
+4. **Pricing/value perception** (14%) — free-to-paid users feel the paid tier's added features aren't clearly communicated
+5. **Missing integrations** (9%) — requests for Notion, Linear, and Slack thread-reply integration
+6. **Other/misc** (4%)
+
+---
+
+## Representative Interview Transcript Excerpts (Anonymized, Paraphrased)
+
+**Enterprise customer (200+ seats):**
+"The desktop experience is great, our teams love the automation rules. But our field staff on mobile keep complaining about lag when checking off tasks — it makes the app feel unreliable in front of clients."
+
+**SMB customer (12 seats, churned last month):**
+"We switched because a competitor had Slack integration out of the box. TaskFlow's roadmap for that felt vague every time we asked support."
+
+**Free-tier user (converted to paid):**
+"Once I figured out the automation builder, it was a game changer. But it took me two weeks to discover it existed — nothing in onboarding pointed me there."
+
+---
+
+## In-App Feedback Widget Submissions (Last 30 Days, Sample)
+
+- 412 total submissions
+- Sentiment breakdown: 38% positive, 27% neutral, 35% negative
+- Most upvoted feature request: "Offline mode for mobile" (89 upvotes)
+- Second most upvoted: "Dark mode improvements — current dark mode has contrast issues" (61 upvotes)
+- Most downvoted recent change: "New task card layout" (127 downvotes, primarily citing reduced information density)
+
+---
+
+## Sentiment Trend (Monthly NPS, Last 6 Months)
+
+| Month | NPS |
+|---|---|
+| March | 45 |
+| April | 43 |
+| May | 41 |
+| June | 40 |
+| July | 39 |
+| August | 38 |
+
+---
+
+## Boundaries / What This File Does NOT Cover
+
+- Ticket volume, categories, or churn-risk account data (see KB_Support_Tickets.txt)
+- Engagement metrics, conversion funnels, or retention cohorts (see KB_Product_Metrics.txt)

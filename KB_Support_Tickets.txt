@@ -1,0 +1,69 @@
+# TaskFlow — Support Ticket Analytics (Zendesk Data)
+
+## Last Updated: August 10, 2026
+
+---
+
+## Volume Overview
+
+- Total tickets this month: 3,180 (up 25% month-over-month)
+- Tickets last month: 2,544
+- Average tickets/day this month: 106 (up from 85)
+- Average first response time: 4.2 hours (SLA target: under 4 hours — currently missing SLA)
+- Average resolution time: 18.6 hours (target: under 24 hours — within target)
+- CSAT on resolved tickets: 82% (down from 88% two months ago)
+
+---
+
+## Ticket Categories (This Month, Ranked by Volume)
+
+1. **Mobile app bugs/performance** — 1,081 tickets (34%)
+2. **Sync issues (desktop/mobile)** — 668 tickets (21%)
+3. **Billing & subscription questions** — 445 tickets (14%)
+4. **Onboarding/setup help** — 382 tickets (12%)
+5. **Integration requests/issues** — 286 tickets (9%)
+6. **Account access/password** — 191 tickets (6%)
+7. **Other** — 127 tickets (4%)
+
+---
+
+## Escalation & Severity Breakdown
+
+- Critical (system down/data loss risk): 8 tickets this month, all resolved within SLA
+- High (major feature broken): 94 tickets, 91 resolved, 3 open
+- Medium: 1,240 tickets
+- Low: 1,838 tickets
+
+---
+
+## Churn-Risk Accounts (Enterprise Tier, Flagged by Support + CS Team)
+
+| Account | Seats | ARR | Risk Signal | Status |
+|---|---|---|---|---|
+| Bramwell Logistics | 340 | $412,000 | 6 escalated tickets in 30 days re: mobile sync; exec sponsor requested QBR | At Risk — QBR scheduled Aug 20 |
+| Foundry Analytics | 210 | $298,000 | CSAT dropped to 61% on last 5 tickets; competitor eval underway per sales | High Risk |
+| Norwood Health Group | 180 | $255,000 | Renewal in 45 days; 3 open tickets on integration reliability | Watch |
+| Delacroix & Co. | 95 | $140,000 | Champion left the company; no ticket activity in 60 days (disengagement signal) | Watch |
+
+---
+
+## Trending Issues (Week-over-Week Change)
+
+- Mobile crash reports on Android 14: +43% this week — engineering notified Aug 8
+- "Task not syncing after reconnect" tickets: +18% this week, correlates with last week's sync service deploy
+- Billing confusion re: free-to-paid upgrade flow: steady at ~15 tickets/day since pricing page update on July 28
+
+---
+
+## Top Support Team Talking Points / Known Workarounds
+
+- Mobile sync delay: advise users to force-close and reopen app; permanent fix targeted for next sprint
+- Free-to-paid confusion: support is directed to walk users through the comparison page manually until self-serve UI improves
+- Android crash issue: known bug on Android 14 devices with battery optimization enabled; workaround is disabling battery optimization for the TaskFlow app
+
+---
+
+## Boundaries / What This File Does NOT Cover
+
+- NPS scores, app store reviews, or qualitative sentiment (see KB_User_Feedback.txt)
+- Engagement, conversion funnel, or retention cohort data (see KB_Product_Metrics.txt)

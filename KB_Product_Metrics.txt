@@ -1,0 +1,77 @@
+# TaskFlow — Product Engagement & Business Metrics
+
+## Last Updated: August 10, 2026
+
+---
+
+## Company Snapshot
+
+- Paying customers: 9,764
+- Annual Recurring Revenue (ARR): $14.88M
+- Net Revenue Retention: 104% (down from 112% two quarters ago)
+- Logo churn (monthly): 2.1% (up from 1.6%)
+
+---
+
+## Free-to-Paid Conversion Funnel
+
+- Current conversion rate: 8.4% (down from 11.2% two quarters ago)
+- Signups (last 30 days): 18,420
+- Activated (completed setup + invited 1 teammate): 61% of signups
+- Reached "aha moment" (created first automation or board): 39% of signups
+- Converted to paid within 14 days: 8.4%
+- Biggest funnel drop-off: between "activated" and "reached aha moment" — 22-point drop, correlates with the onboarding confusion theme in feedback data
+
+---
+
+## Engagement Metrics
+
+- Weekly Active Users (WAU): 71,300
+- Daily Active Users (DAU): 24,900
+- DAU/WAU ratio (stickiness): 35% (down from 41% two quarters ago)
+- Mobile app usage: down 15% month-over-month in session count
+- Mobile session length: down 9% (avg 4.1 min, was 4.5 min)
+- Desktop/web usage: flat, slightly up (+2%)
+
+---
+
+## Retention Cohorts (% of users still active by month, signup cohort basis)
+
+| Cohort Month | Month 1 | Month 3 | Month 6 |
+|---|---|---|---|
+| February 2026 | 68% | 44% | 31% |
+| April 2026 | 65% | 41% | — |
+| June 2026 | 60% | — | — |
+
+Retention has declined roughly 5-8 points at each checkpoint compared to cohorts from earlier in the year.
+
+---
+
+## Performance Benchmarks
+
+- Mobile app cold start time: 2.8s (target: under 2.0s) — regression since v4.3 release
+- Web app load time (p95): 1.4s (within target of under 2s)
+- API p99 latency (task creation endpoint): 310ms (within target of under 500ms)
+- Sync service success rate: 96.2% (target: 99.5%+) — primary driver of sync-related tickets and feedback
+
+---
+
+## Revenue Breakdown by Segment
+
+- Enterprise (100+ seats): $9.1M ARR, 62% of total, NRR 118%
+- Mid-market (20-99 seats): $4.2M ARR, 28% of total, NRR 101%
+- SMB (under 20 seats): $1.58M ARR, 10% of total, NRR 84% (declining segment)
+
+---
+
+## Recent Product Changes That May Correlate With Metric Shifts
+
+- July 15: v4.3 mobile release (new task card layout, background sync rewrite) — coincides with cold start regression and sync success rate dip
+- July 28: Pricing page redesign — coincides with conversion rate decline and billing-related ticket increase
+
+---
+
+## Boundaries / What This File Does NOT Cover
+
+- NPS, reviews, or qualitative sentiment (see KB_User_Feedback.txt)
+- Individual support ticket volume or churn-risk account details (see KB_Support_Tickets.txt)
